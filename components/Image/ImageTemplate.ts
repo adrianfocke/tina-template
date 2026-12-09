@@ -8,6 +8,20 @@ import {
 import { createResponsiveField } from '../../tina/templating/special-fields';
 import ButtonTemplate from '../Button/ButtonTemplate';
 import CallToActionTemplate from '../CallToAction/CallToActionTemplate';
+import TextTemplate from '../Text/TextTemplate';
+import HeadingTemplate from '../Heading/HeadingTemplate';
+
+const NestedImageTemplate = {
+  name: "NestedImage",
+  label: "Nested Image",
+  fields: [
+    {
+      name: "image",
+      label: "Image",
+      type: "image",
+    }
+  ],
+} as Template;
 
 export default {
   name: 'Image',
@@ -39,6 +53,9 @@ export default {
           templates: [
             ButtonTemplate,
             CallToActionTemplate,
+            TextTemplate,
+            HeadingTemplate,
+            NestedImageTemplate
           ],
         },
       ],
@@ -58,13 +75,9 @@ export default {
           description:
             'Next.js sizes attribute for responsive loading, e.g. (max-width: 768px) 100vw, 1200px',
         },
-        {
-          name: 'priority',
-          label: 'Prioritize Loading',
-          type: 'boolean',
-          description: 'Enable for above-the-fold images to improve LCP.',
-        },
+        
       ],
     },
   ],
 } as Template;
+
