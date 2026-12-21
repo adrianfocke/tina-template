@@ -35,7 +35,7 @@
     "@eslint/js": "^9.39.4",
     "@next/eslint-plugin-next": "^16.2.1",
     "@playwright/test": "^1.58.2",
-    "@tinacms/cli": "^4.0.5",
+    "@tinacms/cli": "^4.0.7",
     "@types/node": "^22.19.15",
     "@types/nodemailer": "^6.4.23",
     "baseline-browser-mapping": "^2.10.20",
